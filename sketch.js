@@ -1,6 +1,6 @@
 const trabajitos = [
     {
-        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/img/FOTO%201.webp?raw=true",
+        photo: "https://github.com/antonialarah/primera-nota/blob/main/img/INTENSIDAD%20(1).webp?raw=true",
         title: "FIGURA 3D PAPEL INTENSIDAD",
         description: "Proyecto |, Rene Perea",
     },
