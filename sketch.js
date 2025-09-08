@@ -5,7 +5,7 @@ const trabajitos = [
         description: "Proyecto |, Rene Perea",
     },
     {
-        photo: "https://github.com/antonialarah/primera-nota/blob/main/img/INTENSIDAD%20(1).webp?raw=true",
+        photo: "https://github.com/antonialarah/primera-nota/blob/main/img/luzzzzz%20(1).webp?raw=true",
         title: "OBJETO LUMÍNICO DE PAPEL INTENSIDAD/AGUDO",
         description: "Proyecto |, Rene Perea",
     },
