@@ -1,25 +1,48 @@
 const trabajitos = [
     {
-        photo: "https://profesorfaco.github.io/previa-a-la-prueba/img/foto-1.webp",
-        title: "Súper dibujo",
-        description: "Trabajo de Configuración Visual I, con Prof. Ampuero."
+        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/img/FOTO%201.webp?raw=true",
+        title: "FIGURA 3D PAPEL INTENSIDAD",
+        description: "Proyecto |, Rene Perea",
     },
     {
-        photo: "https://profesorfaco.github.io/previa-a-la-prueba/img/foto-2.webp",
-        title: "Mejor dibujo",
-        description: "Trabajo de Configuración Visual I, con Prof. Perea."
+        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/img/WEBP/lampara%20(1).webp?raw=true",
+        title: "OBJETO LUMÍNICO DE PAPEL INTENSIDAD/AGUDO",
+        description: "Proyecto |, Rene Perea",
     },
     {
-        photo: "https://profesorfaco.github.io/previa-a-la-prueba/img/foto-3.webp",
-        title: "Otro dibujo",
-        description: "Trabajo de Configuración Visual I, con Prof. Pradenas."
+        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/img/WEBP/WEBPDEATHNOTE.webp?raw=true",
+        title: "VINILO DEATH NOTE X TWENTY ONE PILOTS",
+        description: "Proyecto |, Rene Perea",
+    },
+ {
+        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/TACON%20SI.webp?raw=true",
+        title: "INFOGRAFÍA TACONES",
+        description: "Proyecto |||, Clarisa Menteguiaga",
     },
     {
-        photo: "https://profesorfaco.github.io/previa-a-la-prueba/img/foto-4.webp",
-        title: "Paremos de hacer dibujos",
-        description: "Trabajo de Configuración Visual I, con Prof. Otro."
-    }            
-]
+        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/WEBPESPECIE%20SI.webp?raw=true",
+        title: "EVOLUCIÓN DE ESPECIES",
+        description: "Proyecto ||, Rene Perea",
+    },
+    {
+        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/img/WEBP/webpencendedor%20(1).webp?raw=true",
+        title: "PHOTOSHOOT ENCENDEDOR",
+        description: "Proyecto ||, Rene Perea",
+    },
+    {
+        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/img/WEBP/FANZINEWEBP.webp?raw=true",
+        title: "INFOGRAFÍA PROTECT THE DOLLS",
+        description: "Proyecto |||, Clarisa Menteguiaga",
+   
+    },
+    {
+        photo: "https://github.com/antonialarah/previa-a-la-prueba/blob/main/img/WEBP/FANZINEEEEEEE.webp?raw=true",
+        title: "FANZINE PROTECT THE DOLLS",
+        description: "Proyecto |||, Clarisa Menteguiaga",
+   
+    },
+    
+    ]
 
 
 
@@ -236,7 +259,7 @@ var otrxs = [];
 
 
 datos.forEach((x) => {
-    if (x.nombre == "Benjamín Rivas") {
+    if (x.nombre == "Antonia Lara") {
         yo = x;
     } else {
         otrxs.push(x);
@@ -300,12 +323,27 @@ function draw() {
     cylinder(valor / 4, valor / 20);
     pop();
   
-    //la cinta del sombrero
+ //la cinta del sombrero blanco
     push();
-    fill(255);
+    fill(255,255,255);
     translate(0, -valor/5, 0);
-    cylinder(valor / 6, valor / 20);
+    cylinder(valor / 6, valor / 40);
     pop();
+    
+        //la cinta del sombrero azul
+    push();
+    fill(0,13,225);
+    translate(0, -valor/4, 0)
+    cylinder(valor / 6, valor / 40);
+    pop();
+        
+        //la cinta del sombrero rojo
+    push();
+    fill(255,0,0);
+    translate(0, -valor/4.45, 0);
+    cylinder(valor / 6, valor / 40);
+    pop();
+
 
     //la cabeza de U-Cursito
     push();
